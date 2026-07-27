@@ -1,0 +1,18 @@
+ # Date/Time : 22/07/2026 12:56:28 PM # Version : 1.0.0.0
+# Source : Void ValidateCommand(System.String, Boolean) # 
+# Error Type : ExecuteNonQuery: Connection property has not been initialized. # 
+# Error Details : Computer Name : ::1   at System.Data.SqlClient.SqlCommand.ValidateCommand(String method, Boolean async)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Employee_Details.Models.siplDBFactory.siplExecute(String sSQL, DbConnection adConnection) in C:\Users\chinmay.g\Desktop\Employee_Details\Employee_Details\Models\siplDbFactory.cs:line 170 # 
+***********************************************************************************************
+
+ # Date/Time : 22/07/2026 12:57:29 PM # Version : 1.0.0.0
+# Source : Void ValidateCommand(System.String, Boolean) # 
+# Error Type : ExecuteNonQuery: Connection property has not been initialized. # 
+# Error Details : Computer Name : ::1   at System.Data.SqlClient.SqlCommand.ValidateCommand(String method, Boolean async)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Employee_Details.Models.siplDBFactory.siplExecute(String sSQL, DbConnection adConnection) in C:\Users\chinmay.g\Desktop\Employee_Details\Employee_Details\Models\siplDbFactory.cs:line 170 # 
+***********************************************************************************************
+
